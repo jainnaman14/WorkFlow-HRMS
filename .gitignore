@@ -1,0 +1,27 @@
+# Dependencies
+**/node_modules/
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Environment
+.env
+.env.local
+
+# Build
+dist/
+build/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+# .NET
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
