@@ -1,6 +1,7 @@
 import { Role } from "@/lib/workflowData";
 
-export const API = "http://localhost:5000";
+export const API =
+  process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
 
 export type Employee = { id: number; name: string; role: string; department: string; country: string; status: string };
 export type LeaveRequest = { id: number; employeeName: string; leaveType: string; fromDate: string; toDate: string; status: string };
