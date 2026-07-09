@@ -409,7 +409,7 @@ app.MapPost("/api/copilot", async (CopilotRequest request, WorkFlowDbContext db)
     return Results.Ok(new { reply });
 });
 
-app.Run("http://localhost:5000");
+app.Run();
 
 record DecisionDto(string Status);
 record CopilotRequest(string Prompt, string Role);
